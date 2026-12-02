@@ -3,10 +3,10 @@
 </a>
 
 <p align="center">
-  <a href="https://ceresinteligencia.com.br/"><img src="https://img.shields.io/badge/Site-ceresinteligencia.com.br-002D3C?style=flat-square" alt="Site"></a>
-  <a href="https://app.ceresinteligencia.com.br/"><img src="https://img.shields.io/badge/DataCeres-acessar_a_plataforma-00629B?style=flat-square" alt="DataCeres"></a>
-  <a href="https://www.linkedin.com/company/ceresinteligencia/"><img src="https://img.shields.io/badge/LinkedIn-Ceres_Inteligência-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://www.instagram.com/ceresinteligencia/"><img src="https://img.shields.io/badge/Instagram-@ceresinteligencia-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"></a>
+  <a href="https://ceresinteligencia.com.br/"><img src="https://img.shields.io/badge/Site-ceresinteligencia.com.br-F3B01C?style=flat-square&labelColor=002D3C" alt="Site"></a>
+  <a href="https://app.ceresinteligencia.com.br/"><img src="https://img.shields.io/badge/DataCeres-acessar_a_plataforma-F3B01C?style=flat-square&labelColor=002D3C" alt="DataCeres"></a>
+  <a href="https://www.linkedin.com/company/ceresinteligencia/"><img src="https://img.shields.io/badge/LinkedIn-Ceres_Inteligência-F3B01C?style=flat-square&labelColor=002D3C&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.instagram.com/ceresinteligencia/"><img src="https://img.shields.io/badge/Instagram-@ceresinteligencia-F3B01C?style=flat-square&labelColor=002D3C&logo=instagram&logoColor=white" alt="Instagram"></a>
 </p>
 
 ## Sobre a Ceres
