@@ -21,12 +21,11 @@ Hoje, levamos essa experiência para além da consultoria: nossa **Equipe de Tec
 
 ## Soluções digitais
 
-<p>
-  <a href="#dataceres"><img src="./assets/dataceres.svg" alt="DataCeres: análise fundamentalista de ações da B3" width="49%"></a>
-  <a href="#ceresrolim"><img src="./assets/ceresrolim.svg" alt="CeresRolim: gestão tributária do patrimônio" width="49%"></a>
-</p>
+Duas plataformas desenvolvidas pela Equipe de Tecnologia e Inovação da Ceres.
 
 ### DataCeres
+
+<a href="https://app.ceresinteligencia.com.br/"><img src="./assets/dataceres.jpg" alt="DataCeres: dados financeiros para eficiente tomada de decisão" width="100%"></a>
 
 Plataforma de análise fundamentalista de ações brasileiras. O DataCeres reúne cotações, indicadores e demonstrativos financeiros das companhias listadas na B3, com dados padronizados a partir de fontes oficiais (CVM e B3), e incorpora a metodologia de avaliação desenvolvida pela Ceres em duas décadas de valuations.
 
@@ -44,6 +43,8 @@ Mais de 300 empresas, 60 indicadores e 10 anos de histórico, nos planos Gratuit
 <a href="https://app.ceresinteligencia.com.br/register"><img src="https://img.shields.io/badge/Criar_conta_gratuita-F3B01C?style=for-the-badge&logoColor=002D3C" alt="Criar conta gratuita"></a>
 
 ### CeresRolim
+
+<img src="./assets/ceresrolim.jpg" alt="CeresRolim: simplifique a gestão tributária do seu patrimônio" width="100%">
 
 Plataforma de gestão tributária do patrimônio da pessoa física, criada para responder à Lei 15.270/2025, que instituiu o imposto mínimo sobre altas rendas (IRPFM). O CeresRolim calcula o imposto do ano no formato da declaração e mostra qual investimento deixa mais dinheiro no bolso depois de todo imposto. É voltado a investidores e a assessores que acompanham vários clientes.
 
