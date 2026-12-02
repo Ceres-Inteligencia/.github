@@ -1,102 +1,121 @@
-<p align="center">
-  <img src="https://ceresinteligencia.com.br/wp-content/uploads/2026/05/Logo-Ceres-02.svg" alt="Ceres Inteligência" width="320">
-</p>
+<a href="https://ceresinteligencia.com.br/">
+  <img src="./assets/banner.svg" alt="Ceres Inteligência: inteligência para desafios complexos e decisões de alto impacto" width="100%">
+</a>
 
 <p align="center">
-  <b>Consultoria econômico-financeira que transforma rigor técnico em soluções de dados e software.</b>
+  <a href="https://ceresinteligencia.com.br/"><img src="https://img.shields.io/badge/Site-ceresinteligencia.com.br-002D3C?style=flat-square" alt="Site"></a>
+  <a href="https://app.ceresinteligencia.com.br/"><img src="https://img.shields.io/badge/DataCeres-acessar_a_plataforma-00629B?style=flat-square" alt="DataCeres"></a>
+  <a href="https://www.linkedin.com/company/ceresinteligencia/"><img src="https://img.shields.io/badge/LinkedIn-Ceres_Inteligência-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.instagram.com/ceresinteligencia/"><img src="https://img.shields.io/badge/Instagram-@ceresinteligencia-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"></a>
 </p>
 
-<p align="center">
-  <a href="https://ceresinteligencia.com.br/">🌐 Site</a> •
-  <a href="https://app.ceresinteligencia.com.br/">📊 DataCeres</a> •
-  <a href="https://www.linkedin.com/company/ceresinteligencia/">💼 LinkedIn</a> •
-  <a href="https://www.instagram.com/ceresinteligencia/">📷 Instagram</a>
-</p>
+## Sobre a Ceres
 
----
+A **Ceres Inteligência** é uma consultoria econômico-financeira dedicada a apoiar decisões complexas e de alto impacto. Há mais de 20 anos, combinamos economia, finanças, estatística, regulação, tecnologia e conhecimento setorial para assessorar órgãos públicos, grandes empresas, investidores, bancos de desenvolvimento e organismos multilaterais em todas as regiões do Brasil.
 
-## 🌾 Sobre nós
+Nosso nome vem de Ceres, deusa romana da agricultura. Assim como uma boa colheita, uma boa decisão depende de preparo, método e conhecimento do terreno. É esse rigor que nos permite transformar incerteza em escolhas bem fundamentadas e resultados sustentáveis.
 
-A **Ceres Inteligência** apoia decisões complexas há mais de 20 anos, unindo economia, finanças, estatística, regulação, tecnologia e conhecimento setorial. Atendemos órgãos públicos, grandes empresas, investidores, bancos de desenvolvimento e organismos multilaterais em todas as regiões do Brasil.
+Hoje, levamos essa experiência para além da consultoria: nossa **Equipe de Tecnologia e Inovação** desenvolve produtos de dados e software que colocam o conhecimento técnico da Ceres ao alcance de analistas, investidores e gestores.
 
-Nosso nome vem de Ceres, deusa romana da agricultura: assim como uma boa colheita, uma boa decisão depende de preparo, método e conhecimento do terreno.
+<img src="./assets/numeros.svg" alt="Mais de 20 anos de atuação, mais de 1.000 ativos avaliados, mais de R$ 200 bilhões em ativos avaliados e mais de R$ 20 bilhões em transações concluídas" width="100%">
 
-Hoje, damos um novo passo: levar essa experiência para produtos de dados e software, desenvolvidos pela nossa **Equipe de Tecnologia e Inovação**.
-
-## 📈 Em números
-
-| +20 anos | +1.000 ativos avaliados | +R$ 200 bi em ativos avaliados | +R$ 20 bi em transações concluídas |
-| :---: | :---: | :---: | :---: |
-
-## 🚀 Nossos produtos
-
-### 📊 [DataCeres](https://app.ceresinteligencia.com.br/)
-
-Plataforma de análise fundamentalista de ações brasileiras. Reúne cotações, indicadores e demonstrativos financeiros das empresas listadas na B3, com dados padronizados a partir de fontes oficiais (CVM e B3).
-
-**+300 empresas • +60 indicadores • +10 anos de histórico • 4 demonstrativos**
-
-| Módulo | O que faz |
-| --- | --- |
-| **Cotações** | Compara preço, performance e volume de até 10 ações, com histórico ajustado por proventos e exportação em CSV |
-| **Análise** | Compara indicadores entre empresas, setores, grupos e períodos, com benchmarks |
-| **Demonstrativos** | DRE, Balanço, Fluxo de Caixa e DVA — anual, trimestral e TTM |
-| **Watchlist** | Acompanhamento de ações favoritas e criação de grupos personalizados |
-| **Busca** | Encontre empresas por nome ou ticker (<kbd>Ctrl</kbd> + <kbd>K</kbd>) |
-
-**Indicadores:** Valuation (P/L, P/VP, EV/EBITDA, DY) • Rentabilidade (ROE, ROIC, margens) • Endividamento (Dív. Líq./EBITDA, Liquidez, Cobertura de Juros) • Crescimento (CAGR, EPS, Payout)
-
-👉 [**Crie sua conta grátis**](https://app.ceresinteligencia.com.br/register)
-
-### 💼 Consultoria
-
-- Estruturação de concessões, PPPs, desestatizações e M&A
-- Valuations e fairness opinions
-- Análise de regulação e políticas públicas
-- Medição de impactos e avaliação de cenários
-- Estudos e diagnósticos econômico-financeiros
-- Modelagem de negócios, planos de negócios e estudos de demanda
-- Avaliação, seleção e planejamento de carteiras de investimento
-- Capacitação institucional, audiências públicas e workshops
-
-**Setores:** energia • saneamento • gás • recursos hídricos • mineração • transportes • inovação • saúde • varejo • bancário
-
-#### Projetos de destaque
-
-- Assessoria ao BNDES na desestatização das distribuidoras da Eletrobras
-- Plano Estadual de Mineração de Minas Gerais (PEM-MG)
-- Modelagem do Projeto de Integração do Rio São Francisco (PISF), a primeira PPP federal do país
-- Estruturação da alienação de ações da CELG T e de ativos da CELGPAR
-- Concessão de saneamento em 45 municípios de Rondônia
-- Carteira de projetos estratégicos da CODEMGE
-
-#### Credenciais
-
-- Credenciada na CVM como Consultora de Valores Mobiliários
-- Presente nos rankings Anbima, TTR, Leaders League e Bloomberg (League Table de M&A)
-- Signatária do Pacto Global da ONU
-
-## 🛠️ Tecnologia e Inovação
-
-Nossa equipe de tecnologia nasceu para unir o conhecimento técnico da consultoria a ferramentas modernas de dados e software. Construímos soluções que tornam a análise econômico-financeira mais acessível, rápida e confiável.
+## Soluções digitais
 
 <p>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI">
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis">
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
+  <a href="#dataceres"><img src="./assets/dataceres.svg" alt="DataCeres: análise fundamentalista de ações da B3" width="49%"></a>
+  <a href="#ceresrolim"><img src="./assets/ceresrolim.svg" alt="CeresRolim: gestão tributária do patrimônio" width="49%"></a>
 </p>
 
-## 📬 Contato
+### DataCeres
 
-- ✉️ [ceres@ceresinteligencia.com.br](mailto:ceres@ceresinteligencia.com.br) — consultoria
-- ✉️ [dataceres@ceresinteligencia.com.br](mailto:dataceres@ceresinteligencia.com.br) — DataCeres
-- 📍 Av. do Contorno, 3800, 12º andar — Funcionários, Belo Horizonte/MG
+Plataforma de análise fundamentalista de ações brasileiras. O DataCeres reúne cotações, indicadores e demonstrativos financeiros das companhias listadas na B3, com dados padronizados a partir de fontes oficiais (CVM e B3), e incorpora a metodologia de avaliação desenvolvida pela Ceres em duas décadas de valuations.
 
----
+| Módulo | Recursos |
+| --- | --- |
+| **Cotações** | Preço, performance e volume de até 10 ações em um único gráfico, com histórico ajustado por proventos |
+| **Análise comparativa** | Indicadores entre empresas, setores, indústrias e grupos personalizados, período a período e com benchmarks |
+| **Demonstrativos financeiros** | DRE, Balanço Patrimonial, Fluxo de Caixa e DVA, no padrão CVM ou padronizado para comparação; anual, trimestral e TTM |
+| **Valuation** | Fluxo de caixa descontado com premissas editáveis e calibradas pelo histórico de cada companhia |
+| **Custo de capital** | Ke e WACC pela metodologia Ceres, com beta do grupo de referência do setor e custo da dívida próprio |
+| **Watchlist** | Acompanhamento de ações favoritas e grupos de empresas para as análises |
 
-<p align="center"><sub>© Ceres Inteligência Financeira</sub></p>
+Mais de 300 empresas, 60 indicadores e 10 anos de histórico, nos planos Gratuito, Pro e Team.
+
+<a href="https://app.ceresinteligencia.com.br/register"><img src="https://img.shields.io/badge/Criar_conta_gratuita-F3B01C?style=for-the-badge&logoColor=002D3C" alt="Criar conta gratuita"></a>
+
+### CeresRolim
+
+Plataforma de gestão tributária do patrimônio da pessoa física, criada para responder à Lei 15.270/2025, que instituiu o imposto mínimo sobre altas rendas (IRPFM). O CeresRolim calcula o imposto do ano no formato da declaração e mostra qual investimento deixa mais dinheiro no bolso depois de todo imposto. É voltado a investidores e a assessores que acompanham vários clientes.
+
+| Recurso | O que entrega |
+| --- | --- |
+| **Calculadora do IR e do IRPFM** | Patrimônio informado por categoria, com o imposto apurado ano a ano (até quatro anos à frente), o que já foi pago na fonte e o que fica para o ajuste |
+| **Comparador de investimentos** | Opções de renda fixa comparadas pelo retorno líquido de todo imposto, inclusive o efeito sobre o IRPFM da carteira, com ranking pelo valor presente líquido |
+| **ITCMD** | Herança e doação calculadas pela legislação de cada um dos 27 estados |
+| **Gestão de clientes** | Vários clientes por usuário e importação da carteira por planilha padronizada |
+| **Dados de mercado** | CDI, Selic e IPCA realizados e projetados, integrados ao DataCeres |
+
+Disponível nos planos Grátis (estimativa do IRPFM e consultas) e Pro. Acesso sob consulta pelo e-mail [dataceres@ceresinteligencia.com.br](mailto:dataceres@ceresinteligencia.com.br).
+
+## Consultoria
+
+A atuação da Ceres se organiza em três frentes complementares:
+
+| Frente | Escopo |
+| --- | --- |
+| **Fusões e Aquisições (M&A)** | Intermediação de negócios, estruturação de operações, incorporações, reestruturações societárias, definição de estratégias e condução de rodadas de negociação |
+| **Concessões e PPPs** | Estruturação de concessões, PPPs e desestatizações; estudos de viabilidade técnica, econômica e financeira (EVTE); modelagem econômico-financeira; modelo de negócios; Value for Money; suporte a leilões e licitações |
+| **Estudos Econômicos** | Avaliação de impactos econômicos e socioeconômicos, estudos de mercado, diagnósticos setoriais e regulatórios, análise de cenários, desenvolvimento regional e produção técnica |
+
+Complementam essas frentes os valuations e fairness opinions e a capacitação institucional: treinamentos, oficinas, audiências públicas e workshops com comunidades locais.
+
+**Setores de atuação:** energia, saneamento, óleo e gás, recursos hídricos, resíduos sólidos, mineração, transportes, inovação, saúde, varejo e setor bancário.
+
+### Projetos em destaque
+
+| Projeto | Atuação |
+| --- | --- |
+| Desestatização das distribuidoras da Eletrobras | Assessoramento econômico-financeiro ao BNDES em um dos maiores processos de privatização do setor elétrico brasileiro |
+| Plano Estadual de Mineração de Minas Gerais (PEM-MG) | Consultoria econômica e estratégica para a referência da política mineral do estado |
+| Projeto de Integração do Rio São Francisco (PISF) | Modelagem econômica e estratégica do serviço de adução de água bruta, a primeira PPP federal do país |
+| CELG T e CELGPAR | Estruturação da alienação de ações da CELG T e de ativos da CELGPAR |
+| Saneamento em Rondônia | Estudos técnicos e econômicos para a concessão de água e esgoto em 45 municípios |
+| CODEMGE | Avaliação, seleção e planejamento da carteira de investimentos estratégicos |
+
+### Credenciais
+
+- Registrada na CVM como Consultora de Valores Mobiliários, com responsável técnico credenciado como consultor e administrador de carteiras
+- Presente nos rankings Anbima e Transactional Track Record (TTR) de operações de fusões e aquisições
+- Reconhecida no ranking Leaders League de serviços de transações e M&A
+- Posicionada na League Table de assessores financeiros de M&A da Bloomberg
+- Membro do Pacto Global da ONU
+
+As políticas de ética, integridade, PLD, ESG e suitability estão disponíveis na página de [governança](https://ceresinteligencia.com.br/governanca/).
+
+## Tecnologia e Inovação
+
+A Equipe de Tecnologia e Inovação une o conhecimento técnico da consultoria a ferramentas modernas de dados e engenharia de software. Desenvolvemos soluções que tornam a análise econômico-financeira mais acessível, rápida e confiável, sempre com dados de fontes oficiais e metodologia auditável.
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js">
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+</p>
+
+## Contato
+
+| | |
+| --- | --- |
+| **Consultoria** | [ceres@ceresinteligencia.com.br](mailto:ceres@ceresinteligencia.com.br) |
+| **Produtos digitais** | [dataceres@ceresinteligencia.com.br](mailto:dataceres@ceresinteligencia.com.br) |
+| **Telefone** | +55 (31) 3036-2400 |
+| **Endereço** | Av. do Contorno, 3800, 12º andar, Funcionários, Belo Horizonte/MG |
+
+<br>
+
+<p align="center"><sub>© Ceres Inteligência Financeira · <a href="https://ceresinteligencia.com.br/">ceresinteligencia.com.br</a></sub></p>

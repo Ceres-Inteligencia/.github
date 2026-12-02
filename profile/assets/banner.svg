@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 400" width="1600" height="400" role="img" aria-label="Ceres Inteligência — Inteligência para desafios complexos e decisões de alto impacto">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#001A24"/>
+      <stop offset="0.55" stop-color="#002D3C"/>
+      <stop offset="1" stop-color="#004766"/>
+    </linearGradient>
+    <linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FCB813" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#FCB813" stop-opacity="0"/>
+    </linearGradient>
+    <style>.st0{fill:#FFFFFF}.st1{fill:#00609C}.st2{fill:#FCB813}</style>
+  </defs>
+  <rect width="1600" height="400" fill="url(#bg)"/>
+  <g stroke="#FFFFFF" stroke-opacity="0.05" stroke-width="1">
+    <path d="M0 80H1600M0 160H1600M0 240H1600M0 320H1600"/>
+    <path d="M200 0V400M400 0V400M600 0V400M800 0V400M1000 0V400M1200 0V400M1400 0V400"/>
+  </g>
+  <path d="M640 400 L640 368 740 356 840 362 940 342 1040 348 1140 324 1240 330 1340 306 1440 312 1600 252 L1600 400 Z" fill="url(#area)"/>
+  <polyline points="640,368 740,356 840,362 940,342 1040,348 1140,324 1240,330 1340,306 1440,312 1600,252" fill="none" stroke="#FCB813" stroke-opacity="0.45" stroke-width="2.5"/>
+  <g fill="#FCB813" fill-opacity="0.6">
+    <circle cx="1140" cy="324" r="4"/><circle cx="1340" cy="306" r="4"/><circle cx="1600" cy="252" r="4"/>
+  </g>
+  <g transform="translate(96,96) scale(0.34) translate(-180,-140)"><g><path class="st0" d="M727.5,695.4c-61.4,0-115.5-33.2-115.5-94.5s54.1-94.4,115.5-94.4s97,25.1,105.9,54.5h6.6  c-12.6-41.5-56.8-59.9-112.5-59.9c-67.3,0-122.1,36.6-122.1,99.8s54.8,99.8,122.1,99.8c54.5,0,111.2-25.7,118.2-76.8H839  C835.4,661.7,790.5,695.4,727.5,695.4z"></path>	<polygon class="st0" points="875.3,599.6 1044.7,599.6 1044.7,594.3 875.3,594.3 875.3,510.8 1052.2,510.8 1052.2,505.5   868.7,505.5 868.7,696.5 1054.2,696.5 1054.2,691.1 875.3,691.1  "></polygon>	<path class="st0" d="M1208.4,603.7l0.3-0.5c40.9-1.9,56.1-27.3,56.1-45.4c0-34-17.8-52.2-65-52.2h-129.7v191h6.6v-89.9h108.9  c59.1,0,68.3,12.8,68.3,42.3c0,17.4,1.7,41.7,5.3,47.6h6.6c-4.6-7.8-5.3-45.7-5.3-52.7C1260.5,617.6,1244.7,603.9,1208.4,603.7  L1208.4,603.7z M1076.7,601.2v-90.4h122.4c35.7,0,59.1,9.3,59.1,46.8c0,22.2-21.8,43.6-69.3,43.6H1076.7L1076.7,601.2z"></path>	<polygon class="st0" points="1292.8,599.6 1462.2,599.6 1462.2,594.3 1292.8,594.3 1292.8,510.8 1469.7,510.8 1469.7,505.5   1286.2,505.5 1286.2,696.5 1471.7,696.5 1471.7,691.1 1292.8,691.1  "></polygon>	<path class="st0" d="M1631.5,603.1l-79.2-13.9c-39.6-6.9-50.5-20.1-50.5-38.5c0-31.6,30-44.1,82.2-44.1c63.7,0,85.8,20,88.8,52.4  h6.6c-2.3-29.4-18.5-57.8-97-57.8c-59.7,0-87.1,17.9-87.1,49c0,26.2,19.1,38.2,58.1,45L1628,608c36,6.1,50.8,18.7,50.8,39.6  s-15.8,47.9-85.8,47.9c-56.7,0-98.7-13.6-99.3-61.8h-6.6c0.6,27.3,11.2,67.2,104.6,67.2c81.2,0,93.7-32.4,93.7-53.8  C1685.3,623.5,1667.8,609.6,1631.5,603.1L1631.5,603.1z"></path></g><g>	<polygon class="st1" points="212.1,597.7 212.1,450.8 191.7,450.8 191.7,613.1  "></polygon>	<polygon class="st1" points="212.1,745.4 191.3,766.3 506.7,766.3 506.7,745.4  "></polygon>	<polygon class="st2" points="407.4,450.8 212.1,450.8 212.1,597.7  "></polygon>	<polygon class="st2" points="212.1,745.4 212.1,745.4 506.7,745.4 506.7,450.8 506.7,450.8  "></polygon>	<path class="st2" d="M803.4,153.8c0-0.3-0.3-0.5-0.5-0.5c-0.1,0-0.2,0.1-0.3,0.1L407.3,450.8h99.4l296.6-296.7  C803.3,154.1,803.4,154,803.4,153.8L803.4,153.8z"></path></g></g>
+  <rect x="660" y="118" width="4" height="164" fill="#FCB813"/>
+  <g font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" fill="#FFFFFF">
+    <text x="700" y="166" font-size="42" font-weight="600">Inteligência para desafios complexos</text>
+    <text x="700" y="218" font-size="42" font-weight="600">e decisões de alto impacto</text>
+    <text x="702" y="268" font-size="17" font-weight="600" fill="#FCB813" letter-spacing="3">CONSULTORIA ECONÔMICO-FINANCEIRA · DADOS · SOFTWARE</text>
+  </g>
+  <rect y="392" width="1600" height="8" fill="#FCB813"/>
+</svg>

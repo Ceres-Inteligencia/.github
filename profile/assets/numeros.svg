@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 190" width="1600" height="190" role="img" aria-label="Mais de 20 anos; mais de 1.000 ativos avaliados; mais de R$ 200 bilhões em ativos avaliados; mais de R$ 20 bilhões em transações concluídas">
+  <rect width="1600" height="190" rx="14" fill="#002D3C"/>
+  <g stroke="#FFFFFF" stroke-opacity="0.12"><path d="M400 40V150M800 40V150M1200 40V150"/></g>
+  <g font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" text-anchor="middle">
+    <g font-size="54" font-weight="700" fill="#FCB813">
+      <text x="200" y="100">+20</text><text x="600" y="100">+1.000</text><text x="1000" y="100">+R$ 200 bi</text><text x="1400" y="100">+R$ 20 bi</text>
+    </g>
+    <g font-size="21" fill="#E1EFF5">
+      <text x="200" y="140">anos de atuação</text><text x="600" y="140">ativos avaliados</text><text x="1000" y="140">em ativos avaliados</text><text x="1400" y="140">em transações concluídas</text>
+    </g>
+  </g>
+</svg>
